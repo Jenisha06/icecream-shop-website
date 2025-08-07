@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+#header {
+        background-color: #F2ACB9;
+       height: 80px;
+       width: 100%  ;
+       display: flex;
+         justify-content: space-between;
+            align-items: center;
+        
+}
+
+
+#link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-right: 50px;
+    
+
+   
+ 
+}
+.tag {
+    text-decoration: none;
+    color: rgb(155, 17, 68);
+    font-size: 20px;
+    font-weight: 500;
+
+    
+}
+
+#video {
+    border-radius: 20px;
+  
+    margin-top: 15px;
+}
+
+.flavour{
+    width: 200px;
+    height: 200px;
+    border-radius: 30px;
+    background-color: #F2ACB9;
+    margin: 20px;
+    display: inline-block;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    
+}
+
+#menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:center;
+    align-items:center;
+    flex-direction: row;
+    margin-top: 20px;
+}
+
+.first{
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+    
+}
+
+#btn{
+    background-color: #F2ACB9;
+    color: rgb(155, 17, 68);
+    font-size: 22px;
+    height: 60px;
+    width: 200px;
+    border-color: rgb(155, 17, 68) ;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#footer {
+    background-color: #F2ACB9;
+    height: 100px;
+    width: 100%;
+    position: relative;
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+}
+
+#about {
+    width: 70%;
+    background-color: #F2ACB9;
+    padding: 20px;
+  
+   
+    margin-top: 20px;
+}
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <div id="header">
+           
+                <img src="https://img.icons8.com/?size=100&id=SUJRRefaeLqx&format=png&color=000000" id="logo">
+            
+           <div id="link">
+
+              <a  class="tag" href="#">Home</a>
+            <a class="tag"  href="#">About</a>
+            <a class="tag"  href="#">Contact</a>
+            <a  class="tag" href="#">Services</a>
+            
+            <a class="tag"  href="#">Gallery</a>
+           </div>
+          
+
+            </div>        
+        
+    </header>
+<center>
+   <iframe id ="video" width="80%" height="400px"  src="https://www.youtube.com/embed/NdhC_Dai64g" title="Italian gelato ice cream making (chocolate, watermelon, lemon, rice) / korean street food" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+   
+
+</center>
+<center>
+    
+<h1 style="color: rgba(155, 17, 68)">choose your own <i style="color:#F2ACB9 ; background-color: rgba(155, 17, 68);" >flavour</i></h1>
+</center>
+
+
+<div id="menu">
+    <div class="flavour">
+        <img  class="first" src="icecream.jpg"/>       
+    </div>
+     <div class="flavour">
+
+        <img  class="first" src="popsicle.jpg"/>
+     </div>
+      <div class="flavour">
+
+        <img  class="first" src="icecream2.jpg"/>
+      </div>
+       <div class="flavour">
+
+
+        <img  class="first" src="icecream3.jpg"/>
+       </div>
+        <div class="flavour">
+
+        <img  class="first" src="icecream4.jpg"/>
+        </div>
+         <div class="flavour">
+
+        <img  class="first" src="icecream5.jpg"/>
+         </div>
+          <div class="flavour">
+
+        <img  class="first" src="icecream6.jpg"/>
+          </div>
+           <div class="flavour">
+
+        <img  class="first" src="icecream7.jpg"/>
+           </div>
+</div>
+
+<center>
+<button id ="btn" onclick="
+window.location.href='order.html'
+    ">order now</button>
+
+</center>
+<center>
+    <h3 style="color:rgba(155, 17, 68) ;background-color: #F2ACB9; width:fit-content;">About Us</h3>
+    <div id="about">
+
+<p style="color:rgba(155, 17, 68)  ;">At Ice Cream Shop, we believe that ice cream isn't just a dessert — it's a joyful experience, a nostalgic memory, and a creative canvas. Founded with a passion for flavor and a love for community, our shop is dedicated to serving handcrafted ice creams that delight every palate. Whether you're craving timeless classics like rich chocolate and velvety vanilla or adventurous blends like rose pistachio or chili mango, we've got something to surprise and satisfy.
+
+We take pride in using high-quality ingredients, locally sourced whenever possible, and preparing each batch with care and creativity. Our “Choose Your Own Flavour” feature lets you become the artist — mixing and matching bases, toppings, and swirls to create your dream scoop. From family outings to late-night cravings, we're here to make every visit memorable.
+
+Beyond the cone, we're committed to building a vibrant community. Follow us on social media for flavor drops, behind-the-scenes fun, and exclusive offers. Whether you're ordering online or visiting us in person, 2025 Ice Cream Shop is your destination for happiness — one scoop at a time.</p>
+
+    </div>
+
+</center>
+
+
+
+<footer>
+
+    <div id="footer">
+         <p style="text-align: center; color: rgba(155, 17, 68); font-size: 20px;">2025 Ice Cream Shop</p>
+    <p style="text-align: center; color: rgba(155, 17, 68); font-size: 16px;">Follow us on social media!</p>
+    </div>
+   
+</footer>
+
+
+    
+
+   
+
+
+
+
+ 
+
+
+  
+</body>
+</html>
